@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - IT Brokerage Solutions</title>
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="shared.css">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body>
+    <header id="header">
+        <div class="header-cls">
+            <a href="index.html" class="head-logo">
+                <img src="./assets/Stackly-logo-Blue.webp" alt="Logo" class="logo">
+            </a>
+            <div class="nav-items" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html" class="nav-active">Contact</a>
+                <div class="close-btn material-icons" id="closeMenu">close</div>
+                <div class="mob-view">
+                    <a href="login.html" class="btn btn-secondary">Login</a>
+                </div>
+            </div>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-primary">Login <span class="material-icons">login</span></a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="material-icons">menu</span>
+            </div>
+        </div>
+    </header>
+    <section class="inner-page-hero">
+        <div class="inner-hero-bg-pattern"></div>
+        <div class="container inner-hero-container" data-aos="fade-up">
+            <span class="inner-hero-badge"><span class="material-icons">support_agent</span> Get in Touch</span>
+            <h1 class="inner-hero-title">How can we help your business scale?</h1>
+            <p class="inner-hero-desc">Whether you are an enterprise ready to draft an RFP, or an agency looking to join
+                our vetted network, our team is here to assist.</p>
+        </div>
+    </section>
+
+    <section class="contact-routing-section">
+        <div class="container">
+            <div class="routing-grid">
+                <div data-aos="fade-up" data-aos-delay="0">
+                    <div class="routing-card">
+                        <div class="routing-icon"><span class="material-icons">handshake</span></div>
+                        <h3>Enterprise Sales</h3>
+                        <p>Speak with an account executive about posting a project and our escrow services.</p>
+                        <a href="404page.html" class="routing-link">sales@thestackly.com</a>
+                    </div>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="150">
+
+                    <div class="routing-card">
+                        <div class="routing-icon"><span class="material-icons">code</span></div>
+                        <div class="chip chip-success" style="position: absolute; top: 1rem; right: 1rem;">Hiring</div>
+                        <h3>Agency Partnerships</h3>
+                        <p>Questions about the vetting process, code audits, or joining our global network.</p>
+                        <a href="404page.html" class="routing-link">info@thestackly.com</a>
+                    </div>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="0">
+                    <div class="routing-card">
+                        <div class="routing-icon"><span class="material-icons">newspaper</span></div>
+                        <h3>Press & Media</h3>
+                        <p>For press inquiries, brand assets, and interview requests with our leadership team.</p>
+                        <a href="404page.html" class="routing-link">press@thestackly.com</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="form-wrapper" data-aos="fade-up">
+
+                <div class="form-header">
+                    <h2>Send us a Message</h2>
+                    <p>Fill out the form below and a dedicated account manager will be in touch within 24 hours.</p>
+                </div>
+
+                <form id="enterpriseContactForm" class="enterprise-form" novalidate>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" placeholder="Jane Doe">
+                            <span class="error-msg" id="nameError">Please enter your full name.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="companyName">Company Name *</label>
+                            <input type="text" id="companyName" placeholder="Acme Corp">
+                            <span class="error-msg" id="companyError">Please enter your company name.</span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="workEmail">Work Email *</label>
+                            <input type="email" id="workEmail" placeholder="jane@company.com">
+                            <span class="error-msg" id="emailError">Please enter a valid work email.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="inquiryType">Subject *</label>
+                            <select id="inquiryType" class="form-select">
+                                <option value="">Select an option...</option>
+                                <option value="post_project">I want to post a project</option>
+                                <option value="join_network">I am an agency wanting to join</option>
+                                <option value="billing">Billing & Escrow inquiry</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <span class="error-msg" id="subjectError">Please select a subject.</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Project Details or Message *</label>
+                        <textarea id="message" rows="5"
+                            placeholder="Tell us a bit about what you are trying to build or achieve..."></textarea>
+                        <span class="error-msg" id="messageError">Message cannot be empty (min 10 characters).</span>
+                    </div>
+
+                    <div class="form-footer">
+                        <p class="privacy-note"><span class="material-icons">lock</span> Your data is secure. By
+                            submitting, you agree to our Privacy Policy.</p>
+                        <button type="submit" class="btn btn-primary btn-lg" id="submitBtn">Send Message <span
+                                class="material-icons">send</span></button>
+                    </div>
+
+                    <div id="successBanner" class="success-banner hidden">
+                        <span class="material-icons">check_circle</span>
+                        <strong>Message Sent!</strong> We will be in touch shortly.
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="locations-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="super-heading">Global Presence</span>
+                <h2>Our Offices</h2>
+            </div>
+
+            <div class="locations-grid">
+                <div data-aos="fade-up" data-aos-delay="0">
+                    <div class="location-card">
+                        <h3>SA</h3>
+                        <p class="loc-type">Global Headquarters</p>
+                        <p class="loc-address">Chinna Thirupathi<br>Salem<br>Tamil Nadu
+                        </p>
+                    </div>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="150">
+                    <div class="location-card">
+                        <h3>SA</h3>
+                        <p class="loc-type">Phase 2</p>
+                        <p class="loc-address">Ommalur<br>Salem, Tamil Nadu<br></p>
+                    </div>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="300">
+                    <div class="location-card">
+                        <h3>CBE</h3>
+                        <p class="loc-type">Stackly</p>
+                        <p class="loc-address">Coimbatore<br>Tamil Nadu<br></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="support-routing-banner">
+        <div class="container">
+            <div class="support-banner-content" data-aos="fade-up">
+                <div class="banner-text">
+                    <h3>Already have an active contract?</h3>
+                    <p>Log in to your dashboard to manage milestones, release escrow funds, or open a secure support
+                        ticket with your dedicated account manager.</p>
+                </div>
+                <div class="banner-action">
+                    <a href="404page.html" class="btn btn-secondary btn-lg">Go to Client Portal</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="faq-section">
+        <div class="container">
+
+            <div class="section-header head-center">
+                <span class="chip chip-tech">Got Questions?</span>
+                <div class="sec-head">Frequently Asked Questions</div>
+                <div class="sec-desc">Everything you need to know about the platform, our vetting process, and how we
+                    handle enterprise
+                    contracts.</div>
+            </div>
+
+            <div class="faq-container">
+
+                <details class="faq-item" name="faq-accordion" data-aos="fade-up" data-aos-delay="300">
+                    <summary class="faq-question">
+                        How long does it take to receive bids after posting an RFP?
+                        <span class="material-icons faq-icon">expand_more</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Our automated matching engine instantly notifies qualified agencies when your RFP goes live.
+                            Typically, clients receive their first batch of detailed, competitive proposals within 48 to
+                            72 hours.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item" name="faq-accordion" data-aos="fade-up" data-aos-delay="400">
+                    <summary class="faq-question">
+                        What types of technologies do your agencies specialize in?
+                        <span class="material-icons faq-icon">expand_more</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Our network covers the entire modern tech stack. Whether you need a robust enterprise backend
+                            built on .NET and SQL, or a highly interactive frontend utilizing Angular, we have
+                            specialized agencies with verified domain expertise ready to execute.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item" name="faq-accordion" data-aos="fade-up" data-aos-delay="300">
+                    <summary class="faq-question">
+                        How rigorous is the agency vetting process?
+                        <span class="material-icons faq-icon">expand_more</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>We accept less than 5% of the agencies that apply. Our vetting process includes a
+                            comprehensive technical code audit, verification of past client deliverables, security
+                            protocol checks, and an assessment of their financial stability.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item" name="faq-accordion" data-aos="fade-up" data-aos-delay="400">
+                    <summary class="faq-question">
+                        How does the escrow and payment system work?
+                        <span class="material-icons faq-icon">expand_more</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>To protect both parties, project funds are deposited into a secure escrow account upon
+                            contract signing. Funds are only released to the agency when you explicitly approve
+                            predefined project milestones in your client dashboard.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item" name="faq-accordion" data-aos="fade-up" data-aos-delay="400">
+                    <summary class="faq-question">
+                        How much does it cost to use the platform as a client?
+                        <span class="material-icons faq-icon">expand_more</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Posting an RFP and reviewing proposals is entirely free for clients. We charge a small,
+                            transparent platform fee only when a contract is officially awarded, which covers the escrow
+                            services and dedicated account management.</p>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+    <section class="cta-section">
+        <div class="container cta-container">
+            <div class="cta-content">
+                <h2 data-aos="fade-down">Ready to Accelerate Your IT Development?</h2>
+                <p data-aos="fade-up">Join hundreds of enterprises scaling their tech capabilities securely and
+                    efficiently. Post your
+                    project today or apply to join our vetted agency network.</p>
+                <div class="cta-btns" data-aos="flip-up">
+                    <a href="404page.html" class="btn btn-white btn-lg">Post Your Project <span
+                            class="material-icons">arrow_forward</span></a>
+                    <a href="404page.html" class="btn btn-outline-white btn-lg">Apply as an Agency</a>
+                </div>
+            </div>
+            <div class="cta-bg-shape shape-1"></div>
+            <div class="cta-bg-shape shape-2"></div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+
+                <div class="footer-col brand-col" data-aos="fade-up" data-aos-delay="200">
+                    <img src="./assets/Stackly-logo-Blue.webp" alt="logo" class="logo">
+                    <p>The premier B2B marketplace connecting visionary enterprises with the world's top 5% of vetted
+                        software development agencies.</p>
+                    <div class="social-links">
+                        <a href="404page.html"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="404page.html"><i class="fa-brands fa-github"></i></a>
+                        <a href="404page.html"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="500">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+                    <h4>For Clients</h4>
+                    <ul>
+                        <li><a href="404page.html">How to Post an RFP</a></li>
+                        <li><a href="404page.html">Browse Agencies</a></li>
+                        <li><a href="404page.html">Project Benchmarks</a></li>
+                        <li><a href="404page.html">Enterprise Solutions</a></li>
+                        <li><a href="404page.html">Trust & Security</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="400">
+                    <h4>For Agencies</h4>
+                    <ul>
+                        <li><a href="404page.html">How to Apply</a></li>
+                        <li><a href="404page.html">Find Open Projects</a></li>
+                        <li><a href="404page.html">Agency Success Stories</a></li>
+                        <li><a href="404page.html">Partnership Tiers</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Copyright . All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="404page.html">Escrow Policy</a>
+                    <a href="404page.html">Cookie Settings</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('enterpriseContactForm');
+            const submitBtn = document.getElementById('submitBtn');
+            const successBanner = document.getElementById('successBanner');
+
+            const isValidEmail = (email) => {
+                const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                return re.test(String(email).toLowerCase());
+            };
+
+            const setError = (elementId) => {
+                const inputElement = document.getElementById(elementId);
+                const formGroup = inputElement.parentElement;
+                formGroup.classList.remove('success');
+                formGroup.classList.add('error');
+            };
+
+            const setSuccess = (elementId) => {
+                const inputElement = document.getElementById(elementId);
+                const formGroup = inputElement.parentElement;
+                formGroup.classList.remove('error');
+                formGroup.classList.add('success');
+            };
+
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                let isFormValid = true;
+                const nameVal = document.getElementById('fullName').value.trim();
+                if (nameVal === '') {
+                    setError('fullName');
+                    isFormValid = false;
+                } else {
+                    setSuccess('fullName');
+                }
+
+                const companyVal = document.getElementById('companyName').value.trim();
+                if (companyVal === '') {
+                    setError('companyName');
+                    isFormValid = false;
+                } else {
+                    setSuccess('companyName');
+                }
+
+                const emailVal = document.getElementById('workEmail').value.trim();
+                if (emailVal === '' || !isValidEmail(emailVal)) {
+                    setError('workEmail');
+                    isFormValid = false;
+                } else {
+                    setSuccess('workEmail');
+                }
+
+                const subjectVal = document.getElementById('inquiryType').value;
+                if (subjectVal === '') {
+                    setError('inquiryType');
+                    isFormValid = false;
+                } else {
+                    setSuccess('inquiryType');
+                }
+                const msgVal = document.getElementById('message').value.trim();
+                if (msgVal.length < 10) {
+                    setError('message');
+                    isFormValid = false;
+                } else {
+                    setSuccess('message');
+                }
+                if (isFormValid) {
+                    const originalBtnText = submitBtn.innerHTML;
+                    submitBtn.innerHTML = '<span class="material-icons" style="animation: rotateClockwise 1s linear infinite;">autorenew</span> Sending...';
+                    submitBtn.disabled = true;
+
+                    setTimeout(() => {
+
+                        window.location.href = '404page.html'
+                    }, 1500);
+                }
+            });
+
+            const inputs = form.querySelectorAll('input, textarea, select');
+            inputs.forEach(input => {
+                input.addEventListener('input', () => {
+                    if (input.parentElement.classList.contains('error')) {
+                        input.parentElement.classList.remove('error');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+
+</html>

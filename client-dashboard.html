@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Dashboard - ITBroker</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="shared.css">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body>
+    <header id="dashboard-header"
+        style="position: fixed; top: 0; left: 0; right: 0; height: 70px; background: var(--bg-tertiary); border-bottom: var(--border-thin); z-index: 99; display: flex; align-items: center; padding: 0 1rem;">
+        <button class="mobile-menu-toggle" id="mobileToggle" onclick="toggleSidebar()" title="Menu"
+            aria-label="Toggle sidebar">
+            <span class="material-icons">menu</span>
+        </button>
+        <div class="sidebar-backdrop" onclick="closeSidebar()"></div>
+        <div class="header-user-section">
+            <span class="user-greeting">Welcome back, <strong>User!</strong></span>
+
+            <div class="user-avatar-container">
+                <div class="user-avatar" id="user-in">JD</div>
+
+                <div class="user-dropdown">
+                    <div class="dropdown-header">
+                        <p class="dropdown-name">User</p>
+                        <p class="dropdown-email" id="user-mail">john.doe@company.com</p>
+                    </div>
+
+                    <div class="dropdown-divider"></div>
+
+                    <a href="404page.html" class="dropdown-item">
+                        <span class="material-icons">person</span> My Profile
+                    </a>
+                    <a href="404page.html" class="dropdown-item">
+                        <span class="material-icons">settings</span> Settings
+                    </a>
+
+                    <div class="dropdown-divider"></div>
+
+                    <a href="login.html" class="dropdown-item text-danger">
+                        <span class="material-icons">logout</span> Log Out
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="dashboard-layout">
+        <aside class="dashboard-sidebar" id="sidebar" data-aos="fade-right">
+            <div style="padding: 1.5rem; border-bottom: 1px solid var(--sidebar-border);">
+                <img src="assets/Stackly-logo-Blue.webp" alt="Logo" style="width: 140px; filter: brightness(1.2);">
+            </div>
+            <div class="sidebar-grid">
+                <nav class="sidebar-nav">
+                    <div class="sidebar-item active" data-panel="overview">
+                        <span class="material-icons">dashboard</span>
+                        Overview
+                    </div>
+                    <div class="sidebar-item" data-panel="projects">
+                        <span class="material-icons">assignment</span>
+                        My Projects
+                    </div>
+                    <div class="sidebar-item" data-panel="proposals">
+                        <span class="material-icons">inbox</span>
+                        Proposals
+                    </div>
+                    <div class="sidebar-item" data-panel="workspaces">
+                        <span class="material-icons">workspace_premium</span>
+                        Workspaces
+                    </div>
+                </nav>
+                <div class="sidebar-footer">
+                    <a href="index.html" class="btn btn-primary"> <span class="material-icons">arrow_back</span>
+                        Home</a>
+                    <a href="login.html" class="btn btn-secondary"> <span class="material-icons">logout</span>
+                        Logout</a>
+                </div>
+            </div>
+        </aside>
+        <main class="dashboard-main">
+            <section id="panel-overview" class="dashboard-panel active" data-aos="fade-up">
+                <div class="section-header">
+                    <h1>Command Center</h1>
+                    <p>Your 10,000-foot view of technical investments.</p>
+                </div>
+                <div class="overview-metrics" data-aos="fade-up" data-aos-delay="100">
+                    <div class="metric-card">
+                        <span class="metric-number" data-counter="24">0</span>
+                        <span class="metric-label">Total Active Projects</span>
+                    </div>
+                    <div class="metric-card">
+                        <span class="metric-number" data-counter="5">0</span>
+                        <span class="metric-label">Pending Proposals</span>
+                    </div>
+                    <div class="metric-card">
+                        <span class="metric-number" data-counter="247000">$0</span>
+                        <span class="metric-label">Funds in Escrow</span>
+                    </div>
+                    <div class="metric-card">
+                        <span class="metric-number" data-counter="3">0</span>
+                        <span class="metric-label">Next Milestone Due</span>
+                    </div>
+                </div>
+                <div class="todo-list" data-aos="fade-up" data-aos-delay="200">
+                    <div>
+                        <h3>Action Required</h3>
+                        <div class="todo-item">
+                            <h4><span class="material-icons">warning</span> Agency X: Milestone 1 Review</h4>
+                            <p>Approve or request revisions within 48hrs.</p>
+                            <div class="table-actions">
+                                <a href="404page.html" class="btn btn-primary btn-icon"><span
+                                        class="material-icons">check</span>
+                                    Approve</a>
+                                <a href="404page.html" class="btn btn-secondary btn-icon"><span
+                                        class="material-icons">edit</span>
+                                    Revise</a>
+                            </div>
+                        </div>
+                        <div class="todo-item">
+                            <h4><span class="material-icons">chat</span> 3 New Bids on CRM Project</h4>
+                            <p>Review shortlist candidates.</p>
+                            <a href="#" class="btn btn-primary">View Bids</a>
+                        </div>
+                    </div>
+                    <div>
+                        <h3>Recent Activity</h3>
+                        <div class="activity-feed">
+                            <div class="activity-item">
+                                <div class="activity-avatar">AX</div>
+                                <div>
+                                    <strong>Agency X</strong> submitted Milestone 1 deliverable
+                                    <span>· 2hrs ago</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-avatar">Support</div>
+                                <div>
+                                    <strong>Platform Support</strong> NDA signed for FinTech project
+                                    <span>· 1 day ago</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-avatar">JS</div>
+                                <div>
+                                    <strong>Jane S.</strong> (Team) approved escrow release
+                                    <span>· 3 days ago</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="panel-projects" class="dashboard-panel" data-aos="fade-up">
+
+                <div class="section-header"
+                    style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 2rem;">
+                    <div>
+                        <h1>My Projects</h1>
+                        <p style="color: var(--text-secondary);">Manage your RFP lifecycle across all stages.</p>
+                    </div>
+                    <a href="404page.html" class="btn btn-primary" style="font-size: 1rem;">
+                        <span class="material-icons">add</span> Create New RFP
+                    </a>
+                </div>
+
+                <div class="projects-tabs">
+                    <button class="tab-btn" class="tab-btn" data-target="tab-drafts">Drafts (2)</button>
+                    <button class="tab-btn" class="tab-btn active" data-target="tab-active">Active (3)</button>
+                    <button class="tab-btn" data-target="tab-awarded">In Progress (1)</button>
+                    <button class="tab-btn" data-target="tab-completed">Completed (2)</button>
+                </div>
+
+                <div id="projects-content" class="tab-content-container">
+
+                    <div id="tab-drafts" class="tab-pane">
+                        <div class="projects-grid">
+                            <div class="card rfp-dashboard-card">
+                                <div class="rfp-header">
+                                    <span class="chip">Draft</span>
+                                    <span class="post-time">Last edited: 2 hrs ago</span>
+                                </div>
+                                <h3>E-Commerce Platform Redesign</h3>
+                                <div class="metric-row">
+                                    <span class="metric-item"><span class="material-icons">monetization_on</span> Est.
+                                        $100k - $150k</span>
+                                    <span class="metric-item"><span class="material-icons">code</span> Angular /
+                                        Node.js</span>
+                                </div>
+                                <div class="card-actions">
+                                    <a href="404page.html" class="btn btn-primary">Continue Editing</a>
+                                    <a href="404page.html" class="btn btn-secondary btn-icon"><span
+                                            class="material-icons">delete_outline</span></a>
+                                </div>
+                            </div>
+
+                            <div class="card rfp-dashboard-card">
+                                <div class="rfp-header">
+                                    <span class="chip">Draft</span>
+                                    <span class="post-time">Last edited: 3 days ago</span>
+                                </div>
+                                <h3>Internal HR Portal</h3>
+                                <div class="metric-row">
+                                    <span class="metric-item"><span class="material-icons">monetization_on</span> Est.
+                                        $40k - $60k</span>
+                                    <span class="metric-item"><span class="material-icons">code</span> React
+                                        Native</span>
+                                </div>
+                                <div class="card-actions">
+                                    <a href="404page.html" class="btn btn-primary">Continue Editing</a>
+                                    <a href="404page.html" class="btn btn-secondary btn-icon"><span
+                                            class="material-icons">delete_outline</span></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="tab-active" class="tab-pane active">
+                        <div class="projects-grid">
+                            <div class="card rfp-dashboard-card">
+                                <div class="rfp-header">
+                                    <span class="chip chip-success">5 Bids Received</span>
+                                    <span class="post-time" style="color: var(--brand-danger);">Closes in 2 days</span>
+                                </div>
+                                <h3>Enterprise CRM Migration</h3>
+                                <div class="metric-row">
+                                    <span class="metric-item"><span class="material-icons">monetization_on</span> $150k
+                                        Budget</span>
+                                    <span class="metric-item"><span class="material-icons">code</span> .NET / SQL</span>
+                                </div>
+                                <div class="card-actions">
+                                    <a href="404page.html" class="btn btn-primary"
+                                        onclick="openModal('proposalModal')">Review
+                                        Bids</a>
+                                </div>
+                            </div>
+
+                            <div class="card rfp-dashboard-card">
+                                <div class="rfp-header">
+                                    <span class="chip chip-success">12 Bids Received</span>
+                                    <span class="post-time">Closes in 5 days</span>
+                                </div>
+                                <h3>HIPAA-Compliant Patient Portal</h3>
+                                <div class="metric-row">
+                                    <span class="metric-item"><span class="material-icons">monetization_on</span> $85k
+                                        Budget</span>
+                                    <span class="metric-item"><span class="material-icons">code</span> React /
+                                        AWS</span>
+                                </div>
+                                <div class="card-actions">
+                                    <a href="404page.html" class="btn btn-primary"
+                                        onclick="openModal('proposalModal')">Review
+                                        Bids</a>
+                                </div>
+                            </div>
+
+                            <div class="card rfp-dashboard-card">
+                                <div class="rfp-header">
+                                    <span class="chip chip-alert">0 Bids Received</span>
+                                    <span class="post-time">Closes in 12 days</span>
+                                </div>
+                                <h3>Legacy Database Refactoring</h3>
+                                <div class="metric-row">
+                                    <span class="metric-item"><span class="material-icons">monetization_on</span> $45k
+                                        Budget</span>
+                                    <span class="metric-item"><span class="material-icons">code</span> PostgreSQL</span>
+                                </div>
+                                <div class="card-actions">
+                                    <a href="404page.html" class="btn btn-secondary">Edit RFP</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="tab-awarded" class="tab-pane">
+                        <div class="projects-grid">
+                            <div class="card rfp-dashboard-card">
+                                <div class="rfp-header">
+                                    <span class="chip chip-pro">Active Contract</span>
+                                    <span class="post-time">Agency: TechNova Solutions</span>
+                                </div>
+                                <h3>Secure Payment Gateway API</h3>
+
+                                <div class="project-progress">
+                                    <div class="progress-labels">
+                                        <span>Milestone 2 of 4</span>
+                                        <span>50%</span>
+                                    </div>
+                                    <div class="progress-bar-bg">
+                                        <div class="progress-bar-fill" style="width: 50%;"></div>
+                                    </div>
+                                </div>
+
+                                <div class="card-actions" style="margin-top: 1.5rem;">
+                                    <a href="404page.html" class="btn btn-primary">Open Workspace</a>
+                                    <a href="404page.html" class="btn btn-secondary">View Escrow</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="tab-completed" class="tab-pane">
+                        <div class="projects-grid">
+                            <div class="card rfp-dashboard-card">
+                                <div class="rfp-header">
+                                    <span class="chip">Completed</span>
+                                    <span class="post-time">Finished: Oct 12, 2025</span>
+                                </div>
+                                <h3>Cloud Infrastructure Audit</h3>
+                                <div class="metric-row">
+                                    <span class="metric-item">Agency: CloudSec Partners</span>
+                                    <span class="metric-item" style="color: #F59E0B;">
+                                        <span class="material-icons" style="font-size: 1rem;">star</span> 5.0
+                                    </span>
+                                </div>
+                                <div class="card-actions">
+                                    <a href="404page.html" class="btn btn-secondary">View Invoice</a>
+                                    <a href="404page.html" class="btn btn-secondary">Rehire Agency</a>
+                                </div>
+                            </div>
+
+                            <div class="card rfp-dashboard-card">
+                                <div class="rfp-header">
+                                    <span class="chip">Completed</span>
+                                    <span class="post-time">Finished: Aug 04, 2025</span>
+                                </div>
+                                <h3>Customer Support AI Chatbot</h3>
+                                <div class="metric-row">
+                                    <span class="metric-item">Agency: Alpha Labs</span>
+                                    <span class="metric-item" style="color: #F59E0B;">
+                                        <span class="material-icons" style="font-size: 1rem;">star</span> 4.5
+                                    </span>
+                                </div>
+                                <div class="card-actions">
+                                    <a href="404page.html" class="btn btn-secondary">View Invoice</a>
+                                    <a href="404page.html" class="btn btn-secondary">Rehire Agency</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+            <section id="panel-proposals" class="dashboard-panel" data-aos="fade-up">
+                <div class="section-header"
+                    style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 2rem;">
+                    <div>
+                        <h1>Proposal Inbox</h1>
+                        <p style="color: var(--text-secondary);">Compare and shortlist agency bids side-by-side.</p>
+                    </div>
+                </div>
+
+                <div class="proposals-container card">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Agency / Vendor</th>
+                                <th>Bid Amount</th>
+                                <th>Est. Timeline</th>
+                                <th>Tech Match Score</th>
+                                <th>Status</th>
+                                <th style="text-align: right;">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>TechForge Inc.</strong>
+                                    <span
+                                        style="display:block; font-size: 0.85rem; color: var(--text-secondary);">Verified
+                                        Platinum Partner</span>
+                                </td>
+                                <td style="font-weight: 600;">$145,000</td>
+                                <td>5 months</td>
+                                <td><span class="chip chip-success"><span class="material-icons"
+                                            style="font-size: 1rem; margin-right: 4px;">military_tech</span> 98%</span>
+                                </td>
+                                <td><span class="chip chip-pro">Shortlisted</span></td>
+                                <td style="text-align: right;">
+                                    <div class="table-actions">
+                                        <a href="404page.html" class="btn btn-secondary btn-icon"
+                                            title="Send Message"><span class="material-icons">chat</span></a>
+                                        <a href="404page.html" class="btn btn-primary">View
+                                            Pitch</a>
+                                    </div>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <strong>CloudSync Devs</strong>
+                                    <span
+                                        style="display:block; font-size: 0.85rem; color: var(--text-secondary);">Verified
+                                        Gold Partner</span>
+                                </td>
+                                <td style="font-weight: 600;">$110,000</td>
+                                <td>7 months</td>
+                                <td><span class="chip"
+                                        style="background: rgba(245, 158, 11, 0.1); color: #F59E0B;">85%</span></td>
+                                <td><span class="chip">New</span></td>
+                                <td style="text-align: right;">
+                                    <div class="table-actions">
+                                        <a href="404page.html" class="btn btn-secondary btn-icon"
+                                            title="Shortlist"><span class="material-icons">favorite_border</span></a>
+                                        <a href="404page.html" class="btn btn-secondary">View
+                                            Pitch</a>
+                                    </div>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <strong>Apex Agile Architecture</strong>
+                                    <span
+                                        style="display:block; font-size: 0.85rem; color: var(--text-secondary);">Verified
+                                        Gold Partner</span>
+                                </td>
+                                <td style="font-weight: 600;">$175,000</td>
+                                <td>3.5 months</td>
+                                <td><span class="chip chip-success">92%</span></td>
+                                <td><span class="chip">Reviewed</span></td>
+                                <td style="text-align: right;">
+                                    <div class="table-actions">
+                                        <a href="404page.html" class="btn btn-secondary btn-icon"
+                                            title="Shortlist"><span class="material-icons">favorite_border</span></a>
+                                        <a href="404page.html" class="btn btn-secondary">View
+                                            Pitch</a>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="panel-workspaces" class="dashboard-panel" data-aos="fade-up">
+                <div class="section-header">
+                    <h1>Active Workspaces</h1>
+                    <p style="color: var(--text-secondary);">Manage ongoing contracts, deliverables, and escrow
+                        releases.</p>
+                </div>
+
+                <div class="workspace-grid">
+
+                    <div class="card workspace-card">
+                        <div class="workspace-header">
+                            <div>
+                                <h3 style="margin-bottom: 0.2rem;">Secure Payment Gateway API</h3>
+                                <span style="font-size: 0.9rem; color: var(--text-secondary);">Agency: <strong>TechNova
+                                        Solutions</strong></span>
+                            </div>
+                            <span class="chip chip-success">On Schedule</span>
+                        </div>
+
+                        <div class="workspace-meta">
+                            <div class="meta-box">
+                                <span class="meta-label">Total Contract</span>
+                                <span class="meta-value">$95,000</span>
+                            </div>
+                            <div class="meta-box">
+                                <span class="meta-label">Funds in Escrow</span>
+                                <span class="meta-value">$47,500</span>
+                            </div>
+                            <div class="meta-box">
+                                <span class="meta-label">Next Deadline</span>
+                                <span class="meta-value">Oct 24, 2026</span>
+                            </div>
+                        </div>
+
+                        <div class="milestone-tracker">
+                            <div class="progress-labels">
+                                <span>Phase 2: Backend Architecture</span>
+                                <span>50% Complete</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="width: 50%;"></div>
+                            </div>
+                            <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 0.75rem;">
+                                <span class="material-icons"
+                                    style="font-size: 1rem; vertical-align: middle; color: var(--brand-success);">check_circle</span>
+                                Awaiting client approval for Database Schema Document.
+                            </p>
+                        </div>
+
+                        <div class="workspace-actions">
+                            <a href="404page.html" class="btn btn-primary" style="flex: 1;">Enter Workspace</a>
+                            <a href="404page.html" class="btn btn-secondary btn-icon" title="View Files"><span
+                                    class="material-icons">folder</span></a>
+                            <a href="404page.html" class="btn btn-secondary btn-icon" title="Messages"><span
+                                    class="material-icons">chat</span></a>
+                        </div>
+                    </div>
+
+                    <div class="card workspace-card">
+                        <div class="workspace-header">
+                            <div>
+                                <h3 style="margin-bottom: 0.2rem;">Mobile App Native Rewrite</h3>
+                                <span style="font-size: 0.9rem; color: var(--text-secondary);">Agency: <strong>AppForge
+                                        Devs</strong></span>
+                            </div>
+                            <span class="chip chip-alert">Action Required</span>
+                        </div>
+
+                        <div class="workspace-meta">
+                            <div class="meta-box">
+                                <span class="meta-label">Total Contract</span>
+                                <span class="meta-value">$120,000</span>
+                            </div>
+                            <div class="meta-box">
+                                <span class="meta-label">Funds in Escrow</span>
+                                <span class="meta-value">$30,000</span>
+                            </div>
+                            <div class="meta-box">
+                                <span class="meta-label">Next Deadline</span>
+                                <span class="meta-value" style="color: var(--brand-danger);">Overdue (2 Days)</span>
+                            </div>
+                        </div>
+
+                        <div class="milestone-tracker">
+                            <div class="progress-labels">
+                                <span>Phase 4: iOS Deployment</span>
+                                <span>85% Complete</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="width: 85%;"></div>
+                            </div>
+                            <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 0.75rem;">
+                                <span class="material-icons"
+                                    style="font-size: 1rem; vertical-align: middle; color: var(--brand-danger);">warning</span>
+                                Agency has requested a 48-hour extension for App Store review.
+                            </p>
+                        </div>
+
+                        <div class="workspace-actions">
+                            <a href="404page.html" class="btn btn-primary" style="flex: 1;">Enter Workspace</a>
+                            <a href="404page.html" class="btn btn-secondary btn-icon" title="View Files"><span
+                                    class="material-icons">folder</span></a>
+                            <a href="404page.html" class="btn btn-secondary btn-icon" title="Messages"><span
+                                    class="material-icons">chat</span></a>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="client-dashboard.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</body>
+
+</html>

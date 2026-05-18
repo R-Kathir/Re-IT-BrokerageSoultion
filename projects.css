@@ -1,0 +1,283 @@
+.projects-feed-section {
+    padding: 4rem 0 8rem 0;
+    background-color: var(--bg-secondary);
+}
+
+.filter-bar {
+    background: var(--bg-tertiary);
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    border: var(--border-thin);
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+}
+
+.search-input-group {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    align-items: center;
+    background: var(--bg-primary);
+    border: 1px solid #D1D5DB;
+    border-radius: var(--radius-sm);
+    padding: 0.5rem 1rem;
+    transition: var(--trans-fast);
+}
+
+.search-input-group:focus-within {
+    border-color: var(--brand-primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.search-input-group .material-icons {
+    color: var(--text-secondary);
+    margin-right: 0.75rem;
+}
+
+.search-input-group input {
+    width: 100%;
+    border: none;
+    background: transparent;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    color: var(--text-primary);
+    outline: none;
+}
+
+.filter-dropdowns {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.form-select {
+    padding: 0.6rem 2.5rem 0.6rem 1rem;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    color: var(--text-primary);
+    background-color: var(--bg-primary);
+    border: 1px solid #D1D5DB;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    appearance: none;
+    background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%234B5563%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E');
+    background-repeat: no-repeat;
+    background-position: right 1rem top 50%;
+    background-size: 0.65rem auto;
+}
+
+.form-select:focus {
+    border-color: var(--brand-primary);
+    outline: none;
+}
+
+.projects-grid {
+   /* display: grid;
+   grid-template-columns: repeat(auto-fit,minmax(480px,1fr)); */
+   display: flex;
+   flex-direction: row  ;
+   flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.rfp-card {
+    background: var(--bg-tertiary);
+    border: var(--border-thin);
+    border-radius: var(--radius-md);
+    padding: 2rem;
+    box-shadow: var(--shadow-sm);
+    transition: var(--trans-normal);
+}
+
+.rfp-card:hover {
+    border-color: #D1D5DB;
+    box-shadow: var(--shadow-md);
+    transform: translateY(-3px);
+}
+
+.rfp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.post-time {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.rfp-title {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+}
+
+.rfp-client {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    margin-bottom: 2rem;
+}
+
+.rfp-client .material-icons {
+    font-size: 1.1rem;
+}
+
+.rfp-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background: var(--bg-primary);
+    border-radius: var(--radius-sm);
+    padding: 1.25rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid #E5E7EB;
+}
+
+.metric {
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #E5E7EB;
+    padding-left: 1rem;
+}
+
+.metric:first-child {
+    padding-left: 0;
+}
+
+.metric:last-child {
+    border-right: none;
+}
+
+.metric-label {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.metric-value {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.rfp-description {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.rfp-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1.5rem;
+    border-top: 1px solid #E5E7EB;
+}
+
+.tech-stack {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.page-btn {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg-tertiary);
+    border: 1px solid #D1D5DB;
+    border-radius: var(--radius-sm);
+    color: var(--text-primary);
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--trans-fast);
+}
+
+.page-btn:hover:not(.disabled) {
+    background: var(--bg-secondary);
+    border-color: var(--brand-primary);
+    color: var(--brand-primary);
+}
+
+.page-btn.active {
+    background: var(--brand-primary);
+    color: #FFFFFF;
+    border-color: var(--brand-primary);
+}
+
+.page-btn.disabled {
+    color: #9CA3AF;
+    cursor: not-allowed;
+    background: var(--bg-primary);
+}
+
+.page-dots {
+    color: var(--text-secondary);
+    font-weight: 600;
+}
+
+@media (max-width: 992px) {
+    .rfp-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5rem;
+    }
+
+    .rfp-footer .btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .filter-bar {
+        flex-direction: column;
+    }
+
+    .search-input-group,
+    .filter-dropdowns {
+        width: 100%;
+    }
+
+    .form-select {
+        flex: 1;
+        min-width: 120px;
+    }
+
+    .rfp-metrics {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .metric {
+        border-right: none;
+        padding-left: 0;
+        padding-bottom: 1rem;
+        border-bottom: 1px solid #E5E7EB;
+    }
+
+    .metric:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+    }
+    .search-input-group {
+        min-width: 100%;
+    }
+}

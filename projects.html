@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - IT Brokerage Solutions</title>
+    <link rel="stylesheet" href="projects.css">
+    <link rel="stylesheet" href="shared.css">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body>
+    <header id="header">
+        <div class="header-cls">
+            <a href="index.html" class="head-logo">
+                <img src="./assets/Stackly-logo-Blue.webp" alt="Logo" class="logo">
+            </a>
+            <div class="nav-items" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html" class="nav-active">Projects</a>
+                <a href="contact.html">Contact</a>
+                <div class="close-btn material-icons" id="closeMenu">close</div>
+                <div class="mob-view">
+                    <a href="login.html" class="btn btn-secondary">Login</a>
+                </div>
+            </div>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-primary">Login <span class="material-icons">login</span></a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="material-icons">menu</span>
+            </div>
+        </div>
+    </header>
+    <section class="inner-page-hero">
+        <div class="inner-hero-bg-pattern"></div>
+        <div class="container inner-hero-container">
+            <span class="inner-hero-badge"><span class="material-icons">list_alt</span> Open RFPs</span>
+            <h1 class="inner-hero-title">Browse Active Projects</h1>
+            <p class="inner-hero-desc">Filter and bid on high-budget enterprise builds. Only vetted agencies may submit
+                proposals to these exclusive contracts.</p>
+        </div>
+    </section>
+    <section class="projects-feed-section">
+        <div class="container">
+
+            <div class="filter-bar" data-aos="fade-down">
+                <div class="search-input-group">
+                    <span class="material-icons">search</span>
+                    <input type="text" id="searchInput" placeholder="Search project scopes, skills...">
+                </div>
+
+                <div class="filter-dropdowns">
+                    <select id="budgetFilter" class="form-select">
+                        <option value="all">Any Budget</option>
+                        <option value="tier1">$10k - $50k</option>
+                        <option value="tier2">$50k - $150k</option>
+                        <option value="tier3">$150k+</option>
+                    </select>
+
+                    <select id="techFilter" class="form-select">
+                        <option value="all">Tech Stack</option>
+                        <option value="angular">Angular / .NET</option>
+                        <option value="react">React / Node.js</option>
+                        <option value="cloud">AWS / Azure</option>
+                    </select>
+
+                    <select id="sortFilter" class="form-select">
+                        <option value="newest">Sort: Newest</option>
+                        <option value="budget-high">Sort: Budget (High to Low)</option>
+                        <option value="urgent">Sort: Urgent Deadline</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="projects-grid" id="projectsGrid">
+
+                <div class="rfp-card" data-budget="tier2" data-budget-value="85000" data-tech="angular net sql"
+                    data-timestamp="1712600000" data-urgent="false" data-aos="fade-up" data-aos-delay="300">
+                    <div class="rfp-header">
+                        <span class="chip chip-success">Accepting Bids</span>
+                        <span class="post-time">Posted 2 hours ago</span>
+                    </div>
+
+                    <h3 class="rfp-title">Enterprise FinTech Dashboard Migration</h3>
+                    <p class="rfp-client"><span class="material-icons">domain</span> Financial Services Provider (NDA
+                        Required)</p>
+
+                    <div class="rfp-metrics">
+                        <div class="metric">
+                            <span class="metric-label">Est. Budget</span>
+                            <span class="metric-value">$85,000 - $120,000</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">Timeline</span>
+                            <span class="metric-value">4 - 6 Months</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">Proposals</span>
+                            <span class="metric-value">Less than 5</span>
+                        </div>
+                    </div>
+
+                    <p class="rfp-description">Seeking a certified development agency to migrate a legacy monolithic
+                        dashboard to a modern microservices architecture. High security and data compliance required.
+                    </p>
+
+                    <div class="rfp-footer">
+                        <div class="tech-stack">
+                            <span class="chip chip-tech">Angular</span>
+                            <span class="chip chip-tech">.NET Core</span>
+                            <span class="chip chip-tech">SQL Server</span>
+                        </div>
+                        <a href="404page.html" class="btn btn-primary">Submit Proposal</a>
+                    </div>
+                </div>
+
+                <div class="rfp-card" data-budget="tier3" data-budget-value="150000" data-tech="react node aws"
+                    data-timestamp="1712500000" data-urgent="true" data-aos="fade-up" data-aos-delay="400">
+                    <div class="rfp-header">
+                        <span class="chip chip-alert">Urgent Need</span>
+                        <span class="post-time">Posted 1 day ago</span>
+                    </div>
+
+                    <h3 class="rfp-title">HIPAA-Compliant Patient Portal App</h3>
+                    <p class="rfp-client"><span class="material-icons">domain</span> National Healthcare Network</p>
+
+                    <div class="rfp-metrics">
+                        <div class="metric">
+                            <span class="metric-label">Est. Budget</span>
+                            <span class="metric-value">$150,000+</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">Timeline</span>
+                            <span class="metric-value">6 - 8 Months</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">Proposals</span>
+                            <span class="metric-value">10 to 15</span>
+                        </div>
+                    </div>
+
+                    <p class="rfp-description">Full-cycle development of a secure patient communication portal. Requires
+                        deep expertise in healthcare compliance, end-to-end encryption, and cross-platform mobile
+                        development.</p>
+
+                    <div class="rfp-footer">
+                        <div class="tech-stack">
+                            <span class="chip chip-tech">React Native</span>
+                            <span class="chip chip-tech">Node.js</span>
+                            <span class="chip chip-tech">AWS HIPAA</span>
+                        </div>
+                        <a href="404page.html" class="btn btn-primary">Submit Proposal</a>
+                    </div>
+                </div>
+                <div class="rfp-card" data-budget="tier1" data-budget-value="45000" data-tech="react python ai"
+                    data-timestamp="1712400000" data-urgent="false" data-aos="fade-up" data-aos-delay="500">
+
+                    <div class="rfp-header">
+                        <span class="chip chip-success">Accepting Bids</span>
+                        <span class="post-time">Posted 3 days ago</span>
+                    </div>
+
+                    <h3 class="rfp-title">Custom LLM Integration for Support Dashboard</h3>
+                    <p class="rfp-client"><span class="material-icons">domain</span> Global E-Commerce Retailer</p>
+
+                    <div class="rfp-metrics">
+                        <div class="metric">
+                            <span class="metric-label">Est. Budget</span>
+                            <span class="metric-value">$30,000 - $45,000</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">Timeline</span>
+                            <span class="metric-value">2 - 3 Months</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">Proposals</span>
+                            <span class="metric-value">20+</span>
+                        </div>
+                    </div>
+
+                    <p class="rfp-description">Looking for an AI-focused agency to train and integrate a custom Large
+                        Language Model (LLM) into our existing React-based customer support dashboard to automate tier-1
+                        ticketing.</p>
+
+                    <div class="rfp-footer">
+                        <div class="tech-stack">
+                            <span class="chip chip-tech">React</span>
+                            <span class="chip chip-tech">Python</span>
+                            <span class="chip chip-tech">OpenAI API</span>
+                        </div>
+                        <a href="404page.html" class="btn btn-primary">Submit Proposal</a>
+                    </div>
+                </div>
+
+                <div class="rfp-card" data-budget="tier3" data-budget-value="200000" data-tech="cloud aws devops"
+                    data-timestamp="1712700000" data-urgent="true" data-aos="fade-up" data-aos-delay="600">
+
+                    <div class="rfp-header">
+                        <span class="chip chip-alert">Urgent Need</span>
+                        <span class="post-time">Posted 1 hour ago</span>
+                    </div>
+
+                    <h3 class="rfp-title">Multi-Region AWS Infrastructure Migration</h3>
+                    <p class="rfp-client"><span class="material-icons">domain</span> Enterprise SaaS Provider</p>
+
+                    <div class="rfp-metrics">
+                        <div class="metric">
+                            <span class="metric-label">Est. Budget</span>
+                            <span class="metric-value">$180,000 - $250,000</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">Timeline</span>
+                            <span class="metric-value">8 - 12 Months</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">Proposals</span>
+                            <span class="metric-value">Less than 5</span>
+                        </div>
+                    </div>
+
+                    <p class="rfp-description">Critical infrastructure project to migrate our existing single-region
+                        monolithic deployment to a highly available, multi-region containerized architecture on AWS.</p>
+
+                    <div class="rfp-footer">
+                        <div class="tech-stack">
+                            <span class="chip chip-tech">AWS</span>
+                            <span class="chip chip-tech">Terraform</span>
+                            <span class="chip chip-tech">Docker/K8s</span>
+                        </div>
+                        <a href="404page.html" class="btn btn-primary">Submit Proposal</a>
+                    </div>
+                </div>
+
+                <div class="rfp-card" data-budget="tier2" data-budget-value="95000" data-tech="angular net sec"
+                    data-timestamp="1712300000" data-urgent="false" data-aos="fade-up" data-aos-delay="700">
+
+                    <div class="rfp-header">
+                        <span class="chip chip-success">Accepting Bids</span>
+                        <span class="post-time">Posted 5 days ago</span>
+                    </div>
+
+                    <h3 class="rfp-title">Legacy Payment Gateway Security Refactoring</h3>
+                    <p class="rfp-client"><span class="material-icons">domain</span> Logistics & Supply Chain Co.</p>
+
+                    <div class="rfp-metrics">
+                        <div class="metric">
+                            <span class="metric-label">Est. Budget</span>
+                            <span class="metric-value">$75,000 - $95,000</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">Timeline</span>
+                            <span class="metric-value">3 - 5 Months</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-label">Proposals</span>
+                            <span class="metric-value">5 to 10</span>
+                        </div>
+                    </div>
+
+                    <p class="rfp-description">Seeking a certified security and .NET development team to audit and
+                        refactor our internal payment processing gateway to meet the latest strict PCI-DSS compliance
+                        standards.</p>
+
+                    <div class="rfp-footer">
+                        <div class="tech-stack">
+                            <span class="chip chip-tech">.NET</span>
+                            <span class="chip chip-tech">Cybersecurity</span>
+                            <span class="chip chip-tech">Angular</span>
+                        </div>
+                        <a href="404page.html" class="btn btn-primary">Submit Proposal</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="pagination">
+                <button class="page-btn disabled"><span class="material-icons">chevron_left</span></button>
+                <button class="page-btn active">1</button>
+                <button onclick="window.location.href='404page.html'" class="page-btn">2</button>
+                <button onclick="window.location.href='404page.html'" class="page-btn">3</button>
+                <span class="page-dots">...</span>
+                <button onclick="window.location.href='404page.html'" class="page-btn">12</button>
+                <button onclick="window.location.href='404page.html'" class="page-btn"><span
+                        class="material-icons">chevron_right</span></button>
+            </div>
+
+        </div>
+    </section>
+    <section class="faq-section">
+        <div class="container">
+
+            <div class="section-header head-center">
+                <span class="chip chip-tech">Got Questions?</span>
+                <div class="sec-head">Frequently Asked Questions</div>
+                <div class="sec-desc">Everything you need to know about the platform, our vetting process, and how we
+                    handle enterprise
+                    contracts.</div>
+            </div>
+
+            <div class="faq-container">
+
+                <details class="faq-item" name="faq-accordion" data-aos="fade-up" data-aos-delay="300">
+                    <summary class="faq-question">
+                        How long does it take to receive bids after posting an RFP?
+                        <span class="material-icons faq-icon">expand_more</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Our automated matching engine instantly notifies qualified agencies when your RFP goes live.
+                            Typically, clients receive their first batch of detailed, competitive proposals within 48 to
+                            72 hours.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item" name="faq-accordion" data-aos="fade-up" data-aos-delay="400">
+                    <summary class="faq-question">
+                        What types of technologies do your agencies specialize in?
+                        <span class="material-icons faq-icon">expand_more</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Our network covers the entire modern tech stack. Whether you need a robust enterprise backend
+                            built on .NET and SQL, or a highly interactive frontend utilizing Angular, we have
+                            specialized agencies with verified domain expertise ready to execute.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item" name="faq-accordion" data-aos="fade-up" data-aos-delay="300">
+                    <summary class="faq-question">
+                        How rigorous is the agency vetting process?
+                        <span class="material-icons faq-icon">expand_more</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>We accept less than 5% of the agencies that apply. Our vetting process includes a
+                            comprehensive technical code audit, verification of past client deliverables, security
+                            protocol checks, and an assessment of their financial stability.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item" name="faq-accordion" data-aos="fade-up" data-aos-delay="400">
+                    <summary class="faq-question">
+                        How does the escrow and payment system work?
+                        <span class="material-icons faq-icon">expand_more</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>To protect both parties, project funds are deposited into a secure escrow account upon
+                            contract signing. Funds are only released to the agency when you explicitly approve
+                            predefined project milestones in your client dashboard.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item" name="faq-accordion" data-aos="fade-up" data-aos-delay="400">
+                    <summary class="faq-question">
+                        How much does it cost to use the platform as a client?
+                        <span class="material-icons faq-icon">expand_more</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Posting an RFP and reviewing proposals is entirely free for clients. We charge a small,
+                            transparent platform fee only when a contract is officially awarded, which covers the escrow
+                            services and dedicated account management.</p>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+    <section class="cta-section">
+        <div class="container cta-container">
+            <div class="cta-content">
+                <h2 data-aos="fade-down">Ready to Accelerate Your IT Development?</h2>
+                <p data-aos="fade-up">Join hundreds of enterprises scaling their tech capabilities securely and
+                    efficiently. Post your
+                    project today or apply to join our vetted agency network.</p>
+                <div class="cta-btns" data-aos="flip-up">
+                    <a href="404page.html" class="btn btn-white btn-lg">Post Your Project <span
+                            class="material-icons">arrow_forward</span></a>
+                    <a href="404page.html" class="btn btn-outline-white btn-lg">Apply as an Agency</a>
+                </div>
+            </div>
+            <div class="cta-bg-shape shape-1"></div>
+            <div class="cta-bg-shape shape-2"></div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+
+                <div class="footer-col brand-col" data-aos="fade-up" data-aos-delay="200">
+                    <img src="./assets/Stackly-logo-Blue.webp" alt="logo" class="logo">
+                    <p>The premier B2B marketplace connecting visionary enterprises with the world's top 5% of vetted
+                        software development agencies.</p>
+                    <div class="social-links">
+                        <a href="404page.html"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="404page.html"><i class="fa-brands fa-github"></i></a>
+                        <a href="404page.html"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="500">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+                    <h4>For Clients</h4>
+                    <ul>
+                        <li><a href="404page.html">How to Post an RFP</a></li>
+                        <li><a href="404page.html">Browse Agencies</a></li>
+                        <li><a href="404page.html">Project Benchmarks</a></li>
+                        <li><a href="404page.html">Enterprise Solutions</a></li>
+                        <li><a href="404page.html">Trust & Security</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="400">
+                    <h4>For Agencies</h4>
+                    <ul>
+                        <li><a href="404page.html">How to Apply</a></li>
+                        <li><a href="404page.html">Find Open Projects</a></li>
+                        <li><a href="404page.html">Agency Success Stories</a></li>
+                        <li><a href="404page.html">Partnership Tiers</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Copyright . All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="404page.html">Escrow Policy</a>
+                    <a href="404page.html">Cookie Settings</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            const searchInput = document.getElementById('searchInput');
+            const budgetFilter = document.getElementById('budgetFilter');
+            const techFilter = document.getElementById('techFilter');
+            const sortFilter = document.getElementById('sortFilter');
+            const grid = document.getElementById('projectsGrid');
+            const originalCards = Array.from(grid.querySelectorAll('.rfp-card'));
+
+            function updateGrid() {
+                const searchTerm = searchInput.value.toLowerCase();
+                const selectedBudget = budgetFilter.value;
+                const selectedTech = techFilter.value;
+                const selectedSort = sortFilter.value;
+
+                let filteredCards = originalCards.filter(card => {
+                    const title = card.querySelector('.rfp-title').innerText.toLowerCase();
+                    const desc = card.querySelector('.rfp-description').innerText.toLowerCase();
+                    const matchesSearch = title.includes(searchTerm) || desc.includes(searchTerm);
+
+                    const cardBudget = card.getAttribute('data-budget');
+                    const matchesBudget = selectedBudget === 'all' || cardBudget === selectedBudget;
+
+                    const cardTech = card.getAttribute('data-tech');
+                    const matchesTech = selectedTech === 'all' || cardTech.includes(selectedTech);
+
+                    return matchesSearch && matchesBudget && matchesTech;
+                });
+
+                filteredCards.sort((a, b) => {
+                    if (selectedSort === 'newest') {
+                        return b.getAttribute('data-timestamp') - a.getAttribute('data-timestamp');
+                    }
+                    else if (selectedSort === 'budget-high') {
+                        return b.getAttribute('data-budget-value') - a.getAttribute('data-budget-value');
+                    }
+                    else if (selectedSort === 'urgent') {
+                        const aUrgent = a.getAttribute('data-urgent') === 'true' ? 1 : 0;
+                        const bUrgent = b.getAttribute('data-urgent') === 'true' ? 1 : 0;
+                        return bUrgent - aUrgent;
+                    }
+                });
+
+                grid.innerHTML = '';
+
+                if (filteredCards.length === 0) {
+                    grid.innerHTML = `
+                <div style="text-align:center; padding: 3rem; color: #6B7280;">
+                    <span class="material-icons" style="font-size: 3rem; margin-bottom: 1rem;">search_off</span>
+                    <h3>No projects found</h3>
+                    <p>Try adjusting your filters or search terms.</p>
+                </div>
+            `;
+                    return;
+                }
+
+                filteredCards.forEach(card => {
+                    grid.appendChild(card);
+
+                    card.style.opacity = '0';
+                    setTimeout(() => card.style.opacity = '1', 50);
+                });
+            }
+            searchInput.addEventListener('input', updateGrid);
+            budgetFilter.addEventListener('change', updateGrid);
+            techFilter.addEventListener('change', updateGrid);
+            sortFilter.addEventListener('change', updateGrid);
+
+        });
+    </script>
+</body>
+
+</html>
